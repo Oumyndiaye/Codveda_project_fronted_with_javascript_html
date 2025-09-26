@@ -1,0 +1,133 @@
+    body {
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      margin: 0;
+    }
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+        background-color: #6eb5ff; /* couleur douce cohérente avec ton site */
+        color: white;
+        border-radius: 0 0 8px 8px;
+        flex-wrap: wrap;
+    }
+
+        .navbar .logo {
+        font-weight: bold;
+        font-size: 1.2rem;
+        }
+
+        .navbar nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 15px;
+        font-weight: 500;
+        padding: 6px 10px;
+        border-radius: 6px;
+        transition: background 0.3s ease;
+        }
+
+        .navbar nav a:hover {
+        background-color: #5aa3e6;
+        }
+
+        @media (max-width: 600px) {
+        .navbar {
+            flex-direction: column;
+            gap: 10px;
+            text-align: center;
+        }
+    }
+    .contain-container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+              min-height: 100vh;
+
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      width: 100%;
+      max-width: 500px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input {
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 16px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    input:focus {
+      border-color: #6eb5ff;
+      box-shadow: 0 0 5px rgba(110,181,255,0.5);
+    }
+
+    .btn-primary {
+      background: #6eb5ff;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background: #5aa3e6;
+    }
+
+    .btn-secondary {
+      display: block;
+      text-align: center;
+      margin-top: 15px;
+      text-decoration: none;
+      background: #ddd;
+      color: #333;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .btn-secondary:hover {
+      background: #bbb;
+    }
+    textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    resize: vertical; /* l'utilisateur peut redimensionner verticalement */
+    min-height: 100px; /* hauteur initiale */
+    outline: none;
+    transition: all 0.3s ease;
+    }
+
+    textarea:focus {
+    border-color: #6eb5ff;
+    box-shadow: 0 0 5px rgba(110,181,255,0.5);
+    }

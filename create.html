@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Créer un Article</title>
+  <link rel="stylesheet" href="create.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">🛍️ GigaShop</div>
+  <nav>
+    <a href="index.html">Liste des articles</a>
+    <a href="create.html">Vendre un article</a>
+  </nav>
+</header>
+<div class="contain-container">
+      <div class="container">
+    <h1>Vendre un Article</h1>
+
+    <form id="item-form">
+      <input type="text" id="title" placeholder="Que vendez-vous ?" required>
+      <textarea id="description" placeholder="Décrivez votre objet (qualités, caractéristiques, etc.)" required></textarea>
+      <input type="url" id="imageUrl" placeholder="http://..." required>
+      <input type="number" id="price" placeholder="0" step="0.01" required>
+      <button type="submit" class="btn-primary">Valider</button>
+    </form>
+
+  </div>
+</div>
+
+
+  <script src="create.js"></script>
+</body>
+</html>

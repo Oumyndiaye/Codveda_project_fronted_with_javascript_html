@@ -1,0 +1,174 @@
+/* === RESET SIMPLE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f5f7fa; /* même que page création */
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+
+}
+
+/* === HEADER === */
+.header {
+  background: #6eb5ff; /* couleur plus douce */
+  color: white;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-radius:0 0px 8px 8px;
+}
+.header .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.header h1 {
+  font-size: 1.5rem;
+}
+
+.btn-primary {
+  background: white;
+  color: #6eb5ff;
+  text-decoration: none;
+  padding: 3px 7px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 2px solid white;
+}
+
+.btn-primary:hover {
+  background: #5aa3e6;
+  color: white;
+  border-color: #5aa3e6;
+}
+
+/* === TABLE === */
+.container {
+  flex: 1;
+  padding: 20px;
+}
+/* Conteneur pour rendre la table scrollable horizontalement */
+.table-container {
+  width: 100%;
+  overflow-x: auto; /* permet le scroll horizontal */
+  -webkit-overflow-scrolling: touch; /* scroll fluide sur mobile */
+  margin-top: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+/* Table : style de base */
+#items-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px; /* garde une largeur minimale pour éviter que tout s'écrase */
+}
+
+#items-table th, #items-table td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  white-space: nowrap; /* empêche le retour à la ligne et favorise le scroll */
+}
+
+/* Optionnel : rendre l'en-tête un peu plus visible */
+#items-table thead {
+  background-color: #f8f8f8;
+  font-weight: bold;
+}
+
+/* Style responsive pour réduire les paddings sur petits écrans */
+@media (max-width: 600px) {
+  #items-table th, #items-table td {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+}
+
+
+.table-container {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow-x: auto;
+  max-width: 1000px; /* largeur réduite */
+  margin: auto;
+  margin-top: 100px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem; /* taille de texte réduite */
+  min-width: 500px;
+}
+
+thead {
+  background: #a3c4ff; /* couleur plus douce */
+  color: #333;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #f1f1f1;
+}
+button.delete {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.btn-view {
+  background: #6eb5ff;      /* couleur principale douce */
+  color: white;
+  padding: 5px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.btn-view:hover {
+  background: #5aa3e6;      /* effet hover plus foncé */
+  transform: translateY(-2px); /* petit effet de levée */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  th, td {
+    padding: 8px;
+  }
+  .header {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  .table-container {
+    max-width: 95%;
+  }
+}
